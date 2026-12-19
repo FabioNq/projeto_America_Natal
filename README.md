@@ -2,6 +2,9 @@
 
 Documentação técnica e funcional do painel desenvolvido no **Power BI** para análise de desempenho individual, minutagem, efetividade ofensiva e disciplina dos atletas do **América Futebol Clube (Natal - RN)** entre as temporadas de **2023 e 2026**.
 
+
+
+
 ---
 
 ## Objetivo do Projeto
@@ -12,6 +15,32 @@ Centralizar e transformar os dados históricos do elenco em indicadores visuais 
 * O histórico disciplinar (cartões amarelos e vermelhos).
 
 ---
+
+### Fonte de Dados: 
+
+Acesse o [site oficial ogol](https://www.ogol.com.br/equipe/america-rn/2616/jogadores?compet_id_jogos=0&pais=0&epoca_stats_id=155&pos=0&o=ca)
+
+
+
+### Dicionário de dados: 
+
+| Variável | Nome Completo | Tipo de Dado | Descrição |
+| :--- | :--- | :--- | :--- |
+| **jogador** | Nome do Jogador | Texto (`string`) | Nome completo ou apelido esportivo do atleta. |
+| **Posicao** | Posição | Texto (`string`) | Posição de atuação em campo (ex.: Goleiro, Zagueiro, Meio-campo, Atacante). |
+| **J** | Jogos | Numérico (`int`) | Total de partidas disputadas pelo jogador na temporada. |
+| **GM** | Gols Marcados | Numérico (`int`) | Quantidade total de gols feitos pelo atleta. |
+| **MG** | Média de Gols | Numérico (`float`) | Média de gols marcados por partida (`GM / J`). |
+| **T** | Titular | Numérico (`int`) | Número de jogos em que o atleta iniciou a partida entre os titulares. |
+| **RU** | Reserva Utilizado | Numérico (`int`) | Número de jogos em que entrou no decorrer da partida vindo do banco. |
+| **M** | Minutos Jogados | Numérico (`int`) | Tempo total (em minutos) em que o jogador esteve em campo. |
+| **A** | Cartões Amarelos | Numérico (`int`) | Quantidade de cartões amarelos recebidos. |
+| **AA** | Duplo Amarelo | Numérico (`int`) | Expulsões ocorridas após receber o segundo cartão amarelo na mesma partida. |
+| **V** | Cartões Vermelhos | Numérico (`int`) | Quantidade de cartões vermelhos diretos recebidos. |
+| **Temporada** | Temporada | Texto (`string`) | Ano ou período competitivo referente às estatísticas (ex.: `2025`, `2025/26`). |
+
+
+
 
 ## Estrutura do Painel
 
@@ -51,6 +80,8 @@ Localizados no topo do dashboard, apresentam de forma imediata os líderes absol
 
 
 https://github.com/user-attachments/assets/b44d33a4-5374-4c3b-a434-cf8e048adb90
+
+
 
 
 
