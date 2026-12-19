@@ -46,4 +46,14 @@ Localizados no topo do dashboard, apresentam de forma imediata os líderes absol
 
 ---
 
+### 5. Funcionamento do Dashboard : 
+
+
+
+https://github.com/user-attachments/assets/b44d33a4-5374-4c3b-a434-cf8e048adb90
+
+
+
+
+
 
